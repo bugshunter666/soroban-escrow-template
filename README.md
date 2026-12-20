@@ -1,5 +1,7 @@
 # soroban escrow template
 
+[![ci](https://github.com/bugshunter666/soroban-escrow-template/actions/workflows/ci.yml/badge.svg)](https://github.com/bugshunter666/soroban-escrow-template/actions/workflows/ci.yml)
+
 A small escrowed payment contract for Stellar's Soroban, written to be read and
 copied rather than deployed as is. Two parties, one token, and a deadline: the
 payer funds an escrow, releases parts of it to the payee, or takes the remainder
